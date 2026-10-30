@@ -1,95 +1,35 @@
 # Inessa Cho
 
-**Independent researcher & prospective graduate student** focused on  
-**Information Retrieval (IR), NLP, and robust retrieval systems under distribution shift.**
+I build Python tools for data processing and automation, and explore information retrieval and NLP through small experiments.
 
-Interested in how language, meaning, and retrieval reliability evolve across noisy online environments.
+[Research Portfolio](https://inessa-cho.github.io/research-portfolio/)
 
----
+## Research interests
 
-## Research Interests
+- Retrieval systems and evaluation
+- Robust NLP and distribution shift
+- Dataset engineering and reproducible experiments
+- AI-assisted development and research tooling
 
-- Information Retrieval (IR)
-- Robust NLP under distribution shift
-- Retrieval systems in noisy/open-world environments
-- Semantic anomaly & representation analysis
-- OOD detection for embeddings and LLM systems
-- Language & narrative shift across online communities
-- OSINT-oriented text mining workflows
+## Selected projects
 
----
+| Project | Focus | Status |
+| --- | --- | --- |
+| [Robust NLP Shift Lab](https://github.com/inessa-cho/robust-nlp-shift-lab) | AG News topic-shift exploration with TF-IDF and Isolation Forest | Exploratory baseline |
+| [Reddit RAG](https://github.com/inessa-cho/reddit-rag) | Local semantic retrieval with ChromaDB | Experimental pipeline |
+| [Daily Monitoring Pipeline](https://github.com/inessa-cho/DailyMonitoringPipeline) | Python/PostgreSQL collection, clustering, and summaries | Development tool; runtime not revalidated |
+| [Takoyaki Cooking RL](https://github.com/inessa-cho/takoyaki_cooking_rl) | Rule-based and tabular Q-learning comparisons | Documented experiment; single training seed |
+| [Habr Kor](https://github.com/inessa-cho/habr_kor) | Russian-to-Korean translation with MADLAD and GPT post-editing | Personal application |
+| [BadAppleCats](https://github.com/inessa-cho/BadAppleCats) | CLIP/FAISS retrieval for video mosaics | Code snapshot; full reproduction unverified |
 
-## Current Focus
+Project READMEs describe their scope and limitations. Research interests and planned work are not completed research claims.
 
-- Retrieval pipelines (BM25, dense retrieval, reranking)
-- Embedding-space anomaly detection
-- Semantic drift & temporal language shift
-- Retrieval failure analysis under noisy data
-- AI-assisted paper reproduction workflows
-- Lightweight NLP/IR experimentation systems
+## Background and direction
 
----
+My background includes over three years in security consulting. I am developing my work toward Python backend development, data engineering, and research engineering, with a long-term interest in graduate research in IR/NLP.
 
-## Project Portals
+## Tools used across projects
 
-### Research Portfolio
+Python · SQL/PostgreSQL · Docker · Git · scikit-learn · ChromaDB · FAISS
 
-| Track             | Project                          | Repository |
-| ----------------- | -------------------------------- | ---------- |
-| Foundation Series | Basic IR Search Engine           | repo       |
-| Foundation Series | Dense Retrieval Benchmark        | repo       |
-| Foundation Series | Hybrid Retrieval & Reranking     | repo       |
-| Advanced Research | Retrieval Failure Analysis       | repo       |
-| Advanced Research | Semantic Anomaly & OOD Benchmark | repo       |
-
----
-
-### Exploration Lab
-
-| Category         | Project                 | Repository |
-| ---------------- | ----------------------- | ---------- |
-| Retrieval Papers | Contriever Reproduction | repo       |
-| Retrieval Papers | ColBERT Reproduction    | repo       |
-| Retrieval Papers | SPLADE Reproduction     | repo       |
-| OOD Papers       | Paper A                 | repo       |
-| OOD Papers       | Paper B                 | repo       |
-| Semantic Drift   | Paper C                 | repo       |
-
----
-
-### Toy Projects
-
-| Category           | Project                   | Repository |
-| ------------------ | ------------------------- | ---------- |
-| AI Experiments     | AI IRC Community          | repo       |
-| AI Experiments     | Movie Night               | repo       |
-| AI Experiments     | Signal Orb Garden         | repo       |
-| Automation Tools   | AI Server Tools           | repo       |
-| Automation Tools   | Paper Selector            | repo       |
-| Automation Tools   | German Admin Assistant    | repo       |
-| Web Apps           | Signal Garden             | repo       |
-| Games              | Hacker Narrative Game     | repo       |
-| Games              | Backrooms Prototype       | repo       |
-| Creative Coding    | OpenSCAD Gadget Generator | repo       |
-| Personal Utilities | Translation Helpers       | repo       |
-
-
----
-
-## Exploration Areas
-
-- Hybrid retrieval systems
-- Dense retrieval & reranking
-- Embedding analysis
-- Semantic anomaly detection
-- Representation shift analysis
-- Retrieval evaluation pipelines
-- Small OSINT-style NLP tools
-- AI-assisted research workflows
-- Experimental utility prototypes
-
----
-
-## Tech Stack (Exploring)
-
-`Python` · `IR` · `NLP` · `LLMs` · `Embeddings` · `FAISS` · `BM25` · `Sentence Transformers`
+Links to LinkedIn, Hugging Face, and Telegram are in my profile's social links.
