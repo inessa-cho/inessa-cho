@@ -11,6 +11,7 @@ By self-reliance I mean something practical: with limited resources, an individu
 ### Focus
 
 **Information Retrieval** · **Adaptive / Agentic IR** · **NLP / RAG**
+
 Research engineering · Paper-to-code and reproducibility · Evaluation and optimization · AI-assisted software engineering and QA
 
 ---
@@ -18,6 +19,7 @@ Research engineering · Paper-to-code and reproducibility · Evaluation and opti
 ### Selected work
 
 **K-Drug Atlas — retrieval research on Korean public drug data**
+
 Auditing, normalizing and evaluating government drug datasets for hybrid retrieval.
 - Profiled 22 datasets (2,454 files, 1.25M records), with SHA-256 checks on every file before parsing; normalization, entity-resolution and chunking stages each have a verifier, and most have unit tests.
 - LLM-judge evaluation of 1,060 query–document pairs: two judges from different model families plus an adjudicator, Cohen's κ 0.914, verbatim evidence-quote checks, and pass criteria fixed before the pilot.
@@ -26,25 +28,30 @@ Auditing, normalizing and evaluating government drug datasets for hybrid retriev
 - *Public research edition in preparation.*
 
 **Industrial Merchant — deterministic simulation engine**
+
 A 60-day commodity-trading simulation in pure Python (standard library only).
 - Bit-portable RNG, versioned atomic saves, and a news-driven economic model: 6 countries, 108 markets, 45 supply-chain links.
 - 113 engine tests and 79 content-validation checks.
 - *Public release in preparation.*
 
 **Industrial Merchant Balance Lab — Monte Carlo experiments**
+
 Evidence for game-balance decisions, run against a pinned engine and agent library.
 - 14 scripted trader agents, paired seeds, confidence intervals and Pareto comparison; resumable runs with content-addressed IDs.
 - Two experiment rounds recorded, including 8 parameter studies at 100 games per agent and configuration.
 - *Public release in preparation.*
 
 **ForkLab — reproducible local IR experiments**
+
 A CLI for BM25, dense and hybrid retrieval runs (nDCG@10, Recall@100) with config and data snapshots, hashes and run records, plus AST-based analysis of public repositories.
 - *Public release in preparation.*
 
 **[Takoyaki Cooking RL](https://github.com/inessa-cho/takoyaki_cooking_rl) — reinforcement learning**
+
 Tabular Q-learning against rule-based and random agents on a timed 4×4 grid. Raw-state Q-learning fails to serve a tray at 1,000 episodes; a compact state representation reaches the four-tray maximum. Frozen evaluation seeds and a result-verification script; one training seed.
 
 **[BadAppleCats](https://github.com/inessa-cho/BadAppleCats) — embedding retrieval**
+
 Video frames rebuilt as cat-image mosaics using CLIP embeddings, FAISS nearest-neighbour search and brightness matching.
 
 ---
